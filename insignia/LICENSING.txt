@@ -1,0 +1,27 @@
+INSIGNIA AND EMBLEMS
+=====================
+
+The menu emblem is drawn at runtime, or loaded from this folder if you drop
+in a replacement. File name is the emblem id plus .png (example: rangers.png,
+usmc.png, sog.png, flag-usa.png). A square image with transparency works best.
+The game prefers your file and falls back to the original drawing.
+
+Official military insignia, including the Eagle Globe and Anchor, the Ranger
+scroll, the 101st Airborne patch, SAS wings, Spetsnaz marks, and MACV-SOG
+flashes, are trademarks or insignia of their services and governments. This
+personal build may show original drawings that suggest those histories. If
+this game is ever sold or distributed, replace the files in this folder with
+designs you have the rights to use. Do not ship official seals you do not
+have a license for.
+
+National flags shown here are simple original drawings of public flag designs.
+
+The bear-and-porcupine embroidery plays only in the opening sequence. It is
+original art for this project and is not a menu emblem.
+
+List of ids the menu knows:
+  flag-usa, flag-uk, flag-china, flag-russia, flag-france, flag-germany,
+  flag-japan, flag-india, flag-ussr, flag-australia, flag-arvn, flag-nva,
+  flag-vc, usmc, raiders, rangers, airborne-101, us-army, seals, sfod, sas,
+  sbs, spetsnaz, pla-sof, sog, lrrp, force-recon, brandenburg, gurkha,
+  para-sf, ksk, fr-sof, sfg, dac-cong, sapper, lldb
