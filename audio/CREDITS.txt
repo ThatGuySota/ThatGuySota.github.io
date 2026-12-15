@@ -7,7 +7,7 @@ recordings and no ripped samples are used.
 The war-room bed (clock, static, distant booms, paper) and the title sting
 (brass fifth and snare noise) and the menu click are original synthesis in
 this project. No external audio file is used for them. Music and effects
-sliders control those buses. Playback starts on Tap to begin.
+sliders control those buses. Playback starts on the first touch.
 
 Poly Haven CC0 textures (https://polyhaven.com):
 coast_sand_01, grass_ground, pebble_ground_01, rock_boulder_dry,
