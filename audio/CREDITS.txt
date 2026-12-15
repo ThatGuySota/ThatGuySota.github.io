@@ -1,0 +1,26 @@
+Sound in ALWAYS FAITHFUL
+
+Weapon reports, surf, wind, gulls, and the distant battle bed are original
+synthesis written for this game in the Web Audio API. No commercial game
+recordings and no ripped samples are used.
+
+The war-room bed (clock, static, distant booms, paper) and the title sting
+(brass fifth and snare noise) and the menu click are original synthesis in
+this project. No external audio file is used for them. Music and effects
+sliders control those buses. Playback starts on Tap to begin.
+
+Poly Haven CC0 textures (https://polyhaven.com):
+coast_sand_01, grass_ground, pebble_ground_01, rock_boulder_dry,
+kloofendal_48d_partly_cloudy_puresky (HDRI).
+The flag medallion, Pacific table map, star blocks, and gold star emblem
+are drawn in this project. The emblem is not the Eagle, Globe, and Anchor.
+
+
+Rates of fire in the shot clock follow published cyclic or practical figures:
+M1 Garand aimed semi-auto with an en-bloc ping on the eighth round, BAR about
+550 rpm in bursts, M1919 about 500 rpm, Thompson about 700 rpm, M1 carbine
+about 45 rpm, MG 42 about 1,200 rpm, MP 40 about 500 rpm, Kar98k about 15 rpm
+with a bolt cycle, Gewehr 43 about 30 rpm, 88mm about one round in eight
+seconds, 75mm and Sherman 75 about one round in six seconds, 50mm about one
+round in four seconds, 81mm mortar as thump then whistle then impact, and the
+Nebelwerfer as a screaming ripple.
