@@ -1,0 +1,9 @@
+CC0 textures from Poly Haven (https://polyhaven.com), used under CC0.
+
+- coast_sand_01 — sand
+- grass_ground — grass
+- pebble_ground_01 — shingle
+- rock_boulder_dry — rock
+- kloofendal_48d_partly_cloudy_puresky — HDRI environment light
+
+Resized to 512 px JPEG for the phone build. No other texture in this folder is from a game or a paid library.
