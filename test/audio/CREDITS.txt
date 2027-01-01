@@ -1,8 +1,12 @@
-Sound in ALWAYS FAITHFUL
+Sound in BOUND BY HONOR
 
 Weapon reports, surf, wind, gulls, and the distant battle bed are original
 synthesis written for this game in the Web Audio API. No commercial game
 recordings and no ripped samples are used.
+
+All Suno tracks Tony Ortega sent were made on Suno Pro and are cleared for
+commercial use. That covers the studio-head intro music, Resonance of the
+Combine, Radar Watch, and The Last French Horn.
 
 The war-room bed (clock, static, distant booms, paper) and the title sting
 (brass fifth and snare noise) and the menu click are original synthesis in
